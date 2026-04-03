@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "Vue.volar",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "vitest.explorer",
+    "storybook.storybook",
+    "shadcn-ui.shadcn-ui",
+    "antfu.vite"
+  ]
+}
